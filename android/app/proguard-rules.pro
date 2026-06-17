@@ -1,0 +1,5 @@
+-keep class com.google.firebase.** { *; }
+-keep class com.google.android.gms.** { *; }
+-keep class com.example.firebase_notes_manager.** { *; }
+-keepattributes *Annotation*
+-keepattributes SourceFile,LineNumberTable
